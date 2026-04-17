@@ -1,4 +1,4 @@
-namespace CinemaManager_Ghofrane.Models
+namespace CinemaManager_Mostafa.Models
 {
     public class ErrorViewModel
     {

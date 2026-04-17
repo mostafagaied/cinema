@@ -1,9 +1,9 @@
-﻿using CinemaManager_Ghofrane.Models.Cinema;
+﻿using CinemaManager_Mostafa.Models.Cinema;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Linq;
 
-namespace CinemaManager_Ghofrane.Controllers
+namespace CinemaManager_Mostafa.Controllers
 {
     public class ProducersController : Controller
     {

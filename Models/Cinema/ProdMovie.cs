@@ -1,4 +1,4 @@
-﻿namespace CinemaManager_Ghofrane.Models.Cinema
+﻿namespace CinemaManager_Mostafa.Models.Cinema
 {
     public class ProdMovie
     {

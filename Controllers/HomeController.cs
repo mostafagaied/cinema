@@ -1,8 +1,8 @@
 using System.Diagnostics;
-using CinemaManager_Ghofrane.Models;
+using CinemaManager_Mostafa.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CinemaManager_Ghofrane.Controllers
+namespace CinemaManager_Mostafa.Controllers
 {
     public class HomeController : Controller
     {

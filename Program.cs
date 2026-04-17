@@ -1,4 +1,4 @@
-﻿using CinemaManager_Ghofrane.Models.Cinema;
+﻿using CinemaManager_Mostafa.Models.Cinema;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);

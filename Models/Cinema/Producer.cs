@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace CinemaManager_Ghofrane.Models.Cinema;
+namespace CinemaManager_Mostafa.Models.Cinema;
 
 public partial class Producer
 {

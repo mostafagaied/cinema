@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
 
-namespace CinemaManager_Ghofrane.Models.Cinema;
+namespace CinemaManager_Mostafa.Models.Cinema;
 
 public partial class CinemaDbContext : DbContext
 {
